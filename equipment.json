@@ -1,0 +1,22 @@
+[
+    {
+        "equipment_id": "765",
+        "name": "chair",
+        "is_available": true
+    },
+    {
+        "equipment_id": "307",
+        "name": "speaker",
+        "is_available": true
+    },
+    {
+        "equipment_id": "34",
+        "name": "projector",
+        "is_available": true
+    },
+    {
+        "equipment_id": "879",
+        "name": "axe",
+        "is_available": true
+    }
+]
